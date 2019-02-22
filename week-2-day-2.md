@@ -1,5 +1,5 @@
 import java .util.Scanner ;
-public class child satfety {
+public class child safety {
 public static void main (String [] args){
 Scanner input = new scanner (System.in);
 String username;
