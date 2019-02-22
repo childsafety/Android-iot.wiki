@@ -1,0 +1,2 @@
+ problem statement 
+at any emergency situation people get panicked and in that suitation ,they may not be able to operater their smartphone applications ,and cannot immediately defend the attacker and protect their childrens .the proposed system can be useful for childrens for security purpose .it consist  of a warable saftey device having sensors and an emergency button which when activated sends a alert message with location information to the victim's family and nearby police station . 
